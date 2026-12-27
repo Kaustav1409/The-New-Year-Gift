@@ -43,3 +43,19 @@ All screenshots were captured directly from the live production-built app in hea
 - `main`: **Untouched**
 - Production deployment, database, environment variables, and secrets: **Untouched**
 - Next step: Review the Vercel Preview deployment and approve PR merge into `main`.
+
+## 6. Ultra-Premium Luxury Atelier Pass (`LuxuryAtelierMotifs.tsx`)
+Building directly on top of Phase 7.3 ambience (intact) and the initial Phase 7.4 screen-by-screen polish (`c1cd68b`), added original inline SVG atelier motifs in [LuxuryAtelierMotifs.tsx](file:///d:/PROJECTS/Frost%20&%20Fizz/src/components/newyear/LuxuryAtelierMotifs.tsx):
+- **`CornerFiligree`:** Hairline champagne architectural corner brackets framing Signature Studio cards ([page.tsx](file:///d:/PROJECTS/Frost%20&%20Fizz/src/app/page.tsx)), the warm-ivory Sample Keepsake Letter and Recipient Reveal letter ([PublicGiftReveal.tsx](file:///d:/PROJECTS/Frost%20&%20Fizz/src/components/reveal/PublicGiftReveal.tsx)), Live Recipient Preview ([Step1View.tsx](file:///d:/PROJECTS/Frost%20&%20Fizz/src/components/creator/Step1View.tsx)), Memory Capsule vault ([capsule/page.tsx](file:///d:/PROJECTS/Frost%20&%20Fizz/src/app/capsule/page.tsx)), and Group Room invitation card ([groups/page.tsx](file:///d:/PROJECTS/Frost%20&%20Fizz/src/app/groups/page.tsx)).
+- **`KeepsakeSeal2027`:** Embossed champagne metallic circular crest seal (`2027 SEAL`) on the homepage Sample Keepsake Letter and unwrapped Recipient Reveal letter.
+- **`HorologicalDialBezel`:** 60-tick haute horlogerie radial watch bezel framing the crystal hourglass centerpiece on `/countdown` ([CountdownCelebration.tsx](file:///d:/PROJECTS/Frost%20&%20Fizz/src/components/countdown/CountdownCelebration.tsx)).
+- **`EditorialRomanRule`:** Ceremonial Roman numeral dividers (`I`, `II`, `III`) on the homepage storytelling band.
+- **`VaultTimelineBadge`:** `2026 — 2027` vault badge on Memory Capsules.
+- **Real Resolution Progress Bar ([resolutions/page.tsx](file:///d:/PROJECTS/Frost%20&%20Fizz/src/app/resolutions/page.tsx)):** Live percentage bar computed strictly from checked goals (`completedCount / goals.length`), zero fake progress.
+
+### Re-Verification After Atelier Pass
+- `npm run typecheck`: **0 errors**
+- `npm test`: **17/17 files, 95/95 tests passed**
+- `npm run build`: **0 errors, 43 routes compiled** (`103 kB` shared First Load JS, `/` `113 kB`)
+- **Live Chrome Playwright QA:** **12/12 routes HTTP 200, 0 overflow**, **7/7 viewports 0 overflow**, **`AMBIENCE_CANVAS_ANIMATED=true`**, **`CONSOLE_ERRORS=0`**.
+- Visually inspected updated screenshots: `p74-desktop-home.png`, `p74-countdown.png`, `p74-memory-capsules.png`, `p74-resolution-boards.png`, `p74-group-rooms.png`.
