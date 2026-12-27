@@ -130,7 +130,11 @@ export function CountdownCelebration() {
         <div className="relative flex items-center justify-center">
           <CelestialHaloRings />
           <HorologicalDialBezel className="absolute h-[340px] w-[340px] opacity-75 sm:h-[420px] sm:w-[420px]" />
-          <NewYearTimepiece targetYear={2027} progressPercent={98.8} />
+          <NewYearTimepiece
+            targetYear={2027}
+            showControls
+            onMidnightReached={triggerCelebration}
+          />
         </div>
 
         <CountdownBar className="w-full" />
