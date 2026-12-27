@@ -3,6 +3,10 @@
 import { useEffect, useState } from "react";
 import { Check, Copy, Download, Hourglass, Loader2, Lock, Plus, Trash2 } from "lucide-react";
 import { Container } from "@/components/design-system/Container";
+import {
+  CornerFiligree,
+  VaultTimelineBadge,
+} from "@/components/newyear/LuxuryAtelierMotifs";
 import { Button } from "@/components/ui/Button";
 import { Input } from "@/components/ui/Input";
 import { Textarea } from "@/components/ui/Textarea";
@@ -231,16 +235,18 @@ export default function MemoryCapsulePage() {
             <Hourglass className="h-4 w-4" aria-hidden="true" />
             2026 → 2027 Time Capsule
           </p>
+          <VaultTimelineBadge />
           <h1 className="font-display text-4xl font-semibold text-snow-white sm:text-5xl">
             New Year Memory Capsule
           </h1>
-          <p className="text-base leading-relaxed text-soft-silver/85">
+          <p className="font-serif text-lg leading-relaxed text-soft-silver/88">
             Capture what made 2026 meaningful, schedule an optional unlock date,
             and save your capsule to a private shareable link.
           </p>
         </div>
 
-        <div className="ny-card-glass space-y-6 rounded-3xl border border-champagne-gold/25 bg-[#0E1A36]/65 p-6 backdrop-blur-xl sm:p-8">
+        <div className="ny-glass-luxe relative space-y-6 rounded-3xl p-6 sm:p-8">
+          <CornerFiligree className="opacity-40" />
           <div className="flex flex-wrap items-center justify-between gap-3 border-b border-champagne-gold/15 pb-4">
             <span className="font-mono text-xs uppercase tracking-[0.2em] text-champagne-gold">
               Capsule Builder

@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { Check, Copy, Loader2, LogIn, Plus, Users } from "lucide-react";
 import { Container } from "@/components/design-system/Container";
+import { CornerFiligree } from "@/components/newyear/LuxuryAtelierMotifs";
 import { Button } from "@/components/ui/Button";
 import { Input } from "@/components/ui/Input";
 import { Textarea } from "@/components/ui/Textarea";
@@ -163,9 +164,10 @@ export default function GroupsPage() {
           <div className="grid gap-6 md:grid-cols-2">
             <form
               onSubmit={(e) => void createRoom(e)}
-              className="ny-card-glass space-y-4 rounded-3xl border border-champagne-gold/25 bg-[#0E1A36]/65 p-6"
+              className="ny-glass-luxe relative space-y-4 rounded-3xl p-6 sm:p-7"
             >
-              <h2 className="font-serif text-2xl font-semibold text-snow-white">
+              <CornerFiligree className="opacity-45" />
+              <h2 className="font-headline text-2xl font-normal text-snow-white">
                 Create a Room
               </h2>
               <Input

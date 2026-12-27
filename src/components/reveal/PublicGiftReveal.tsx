@@ -21,6 +21,10 @@ import {
 } from "@/components/festive";
 import { NewYearWishJarInteractive } from "@/components/experiences/NewYearWishJarInteractive";
 import { TreeOfAppreciationInteractive } from "@/components/experiences/TreeOfAppreciationInteractive";
+import {
+  CornerFiligree,
+  KeepsakeSeal2027,
+} from "@/components/newyear/LuxuryAtelierMotifs";
 import { Button } from "@/components/ui/Button";
 import { Card } from "@/components/ui/Card";
 import { Input } from "@/components/ui/Input";
@@ -464,10 +468,17 @@ export function PublicGiftReveal({
                   viewport={{ once: true, amount: 0.15 }}
                   transition={{ duration: 0.55, ease: FESTIVE_EASE }}
                 >
-                  <Card variant="ivory" className="space-y-5 p-8 sm:p-12">
-                    <p className="font-mono text-[11px] tracking-[0.2em] text-velvet-burgundy uppercase">
-                      Personal Letter
-                    </p>
+                  <Card
+                    variant="ivory"
+                    className="relative overflow-hidden space-y-5 bg-gradient-to-br from-[#FFFDF9] via-[#F7F2E8] to-[#EFE5D2] p-8 sm:p-12"
+                  >
+                    <CornerFiligree color="#9E7B3A" className="opacity-45" />
+                    <div className="relative flex items-center justify-between gap-4">
+                      <p className="font-mono text-[11px] tracking-[0.2em] text-velvet-burgundy uppercase">
+                        Personal Letter
+                      </p>
+                      <KeepsakeSeal2027 size="sm" label="2027" sublabel="SEAL" />
+                    </div>
                     <h2 className="font-headline text-3xl font-normal text-midnight-forest">
                       {gift.recipientGreeting || `Dearest ${gift.recipientName},`}
                     </h2>

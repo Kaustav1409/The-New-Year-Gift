@@ -23,6 +23,11 @@ import {
   CelestialHaloRings,
   FestiveHeroDecor,
 } from "@/components/newyear/FestiveAtmosphereDecor";
+import {
+  CornerFiligree,
+  EditorialRomanRule,
+  KeepsakeSeal2027,
+} from "@/components/newyear/LuxuryAtelierMotifs";
 import { StyledLink } from "@/components/ui/Link";
 import { NEW_YEAR_FRAMES } from "@/lib/social/frameCatalog";
 
@@ -197,25 +202,23 @@ export default function HomePage() {
         <Container className="grid gap-6 lg:grid-cols-3">
           {[
             {
-              step: "01",
+              step: "I",
               title: "One Moment, Not a Hundred Messages",
               body: "When the clock strikes twelve, everyone receives the same forwarded graphic. A personal memory gift stops time for the person reading it.",
             },
             {
-              step: "02",
+              step: "II",
               title: "Create in Minutes, No Login Needed",
               body: "Pick an experience, add your words and photos, choose midnight music or animation, and publish straight to a private link or QR code.",
             },
             {
-              step: "03",
+              step: "III",
               title: "Built for Privacy & Joy",
               body: "Optional passcode lock, scheduled midnight reveal, and download-ready keepsakes ensure every private memory stays yours.",
             },
           ].map((item) => (
-            <div key={item.step} className="ny-glass-luxe rounded-3xl p-7 space-y-3">
-              <span className="font-mono text-xs tracking-[0.25em] text-champagne-gold">
-                {item.step}
-              </span>
+            <div key={item.step} className="ny-glass-luxe rounded-3xl p-7 space-y-4">
+              <EditorialRomanRule numeral={item.step} />
               <h2 className="font-headline text-2xl font-normal text-snow-white">
                 {item.title}
               </h2>
@@ -258,6 +261,7 @@ export default function HomePage() {
                   href={exp.href}
                   className={`ny-hover-card ny-glass-luxe group relative flex flex-col justify-between rounded-3xl bg-gradient-to-br p-8 sm:p-10 ${exp.span} ${exp.accent}`}
                 >
+                  <CornerFiligree className="opacity-55 transition-opacity duration-300 group-hover:opacity-100" />
                   <div className="space-y-5">
                     <div className="flex items-center justify-between">
                       <span className="font-mono text-[11px] uppercase tracking-[0.22em] text-champagne-gold/90">
@@ -308,20 +312,24 @@ export default function HomePage() {
           </div>
 
           <div className="grid gap-6 lg:grid-cols-12">
-            {/* Real sample keepsake letter preview */}
-            <div className="rounded-3xl border border-champagne-gold/35 bg-warm-ivory p-8 text-[#080B18] shadow-[0_24px_60px_-24px_rgba(4,6,14,0.9)] sm:p-10 lg:col-span-6">
-              <p className="font-mono text-[10px] font-semibold uppercase tracking-[0.24em] text-[#7767C8]">
-                Sample Keepsake Letter
-              </p>
-              <h3 className="mt-4 font-display text-3xl font-semibold text-[#080B18]">
+            {/* Real sample keepsake letter preview — deliberate warm-ivory contrast */}
+            <div className="relative overflow-hidden rounded-3xl border border-champagne-gold/45 bg-gradient-to-br from-[#FFFDF9] via-[#F7F2E8] to-[#EFE5D2] p-8 text-[#080B18] shadow-[0_28px_70px_-24px_rgba(4,6,14,0.92)] sm:p-10 lg:col-span-6">
+              <CornerFiligree color="#9E7B3A" className="opacity-45" />
+              <div className="relative flex items-start justify-between gap-4">
+                <p className="font-mono text-[10px] font-semibold uppercase tracking-[0.24em] text-[#7767C8]">
+                  Sample Keepsake Letter
+                </p>
+                <KeepsakeSeal2027 size="sm" label="2027" sublabel="SEAL" />
+              </div>
+              <h3 className="relative mt-3 font-display text-3xl font-semibold text-[#080B18]">
                 Dearest Maya,
               </h3>
-              <p className="mt-4 font-serif text-lg leading-7 text-[#10182B]/90 sm:text-xl">
+              <p className="relative mt-4 font-serif text-lg leading-7 text-[#10182B]/90 sm:text-xl">
                 Before the clock turns to 2027, I wanted to pause and keep our
                 favorite memories in one place — the midnight drives, the honest
                 talks, and every small laugh that made this year brighter.
               </p>
-              <div className="mt-7 flex items-center justify-between border-t border-[#080B18]/12 pt-5">
+              <div className="relative mt-7 flex items-center justify-between border-t border-[#080B18]/12 pt-5">
                 <p className="font-script text-3xl text-[#24193E]">
                   With gratitude, Aarav
                 </p>

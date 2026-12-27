@@ -247,6 +247,30 @@ export default function ResolutionsPage() {
           </div>
         </div>
 
+        {/* Real completion progress bar derived directly from actual checked goals */}
+        {goals.length > 0 && (() => {
+          const completedCount = goals.filter((g) => g.done).length;
+          const pct = Math.round((completedCount / goals.length) * 100);
+          return (
+            <div className="ny-glass-luxe rounded-2xl px-5 py-4 space-y-2.5">
+              <div className="flex items-center justify-between text-xs">
+                <span className="font-mono uppercase tracking-[0.2em] text-champagne-gold">
+                  2027 Progress
+                </span>
+                <span className="font-mono tabular-nums text-soft-silver/85">
+                  {completedCount} of {goals.length} completed · {pct}%
+                </span>
+              </div>
+              <div className="h-1.5 w-full overflow-hidden rounded-full bg-[#080B18]/90">
+                <div
+                  className="h-full rounded-full bg-gradient-to-r from-champagne-gold via-metallic-gold to-luminous-turquoise transition-all duration-500"
+                  style={{ width: `${pct}%` }}
+                />
+              </div>
+            </div>
+          );
+        })()}
+
         {error && (
           <p role="alert" className="rounded-xl border border-rose-400/40 bg-rose-950/40 px-4 py-2.5 text-xs text-rose-200">
             {error}

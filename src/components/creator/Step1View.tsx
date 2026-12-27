@@ -7,6 +7,7 @@ import { motion } from "framer-motion";
 import { ArrowRight, Check, Sparkles } from "lucide-react";
 import { Container } from "@/components/design-system/Container";
 import { FESTIVE_EASE } from "@/components/festive";
+import { CornerFiligree } from "@/components/newyear/LuxuryAtelierMotifs";
 import { Button } from "@/components/ui/Button";
 import { Card } from "@/components/ui/Card";
 import { Input } from "@/components/ui/Input";
@@ -274,6 +275,7 @@ export function Step1View() {
                 activeTheme.surfaceClass,
               )}
             >
+              <CornerFiligree className="opacity-50" />
               <div className="relative aspect-[16/10] w-full overflow-hidden rounded-xl border border-champagne-gold/25">
                 <Image
                   src={activeTemplate.image}
